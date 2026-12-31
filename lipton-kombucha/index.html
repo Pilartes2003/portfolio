@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lipton Kombucha — Feel Alive</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<!-- Duas telas: a fruta fica atrás do texto, a lata à frente dele. -->
+<canvas id="fruit-stage" aria-hidden="true"></canvas>
+<canvas id="can-stage" aria-hidden="true"></canvas>
+
+<header class="bar">
+  <nav class="bar__side">
+    <a href="#flavours">Flavours</a>
+    <a href="#why">Why kombucha</a>
+  </nav>
+  <a class="bar__mark" href="#top"><img src="imagens/lipton-logo.svg" alt="Lipton"></a>
+  <nav class="bar__side bar__side--end">
+    <a href="#ingredients">Ingredients</a>
+    <span class="bar__size">250 ml</span>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="hero">
+    <h1 class="hero__line">
+      <span>FEEL ALIVE.</span>
+      <span>FEEL KOMBUCHA-CHA.</span>
+    </h1>
+    <p class="hero__note">Naturally fermented tea<br>with live cultures</p>
+    <p class="hero__scroll">Scroll</p>
+  </section>
+
+  <section class="flavour" id="f-raspberry" data-flavour="raspberry">
+    <div class="flavour__type">
+      <p class="flavour__kicker">01 — Kombucha</p>
+      <h2>RASP<br>BERRY</h2>
+    </div>
+    <div class="flavour__copy">
+      <p class="flavour__tag">So alive</p>
+      <p>Ready to feel alive with Lipton Kombucha Raspberry? Crafted for those who love to embrace life, it's a burst of natural fruit flavour and bubbly goodness in every sip. Let the tiny bubbles and deliciously fruity flavours take you on a flavour-filled journey.</p>
+      <ul class="spec">
+        <li><b>250 ml</b><span>also in 4×250 ml</span></li>
+        <li><b>Low</b><span>in sugar</span></li>
+        <li><b>0.2%</b><span>kombucha powder</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="flavour" id="f-strawberry" data-flavour="strawberry">
+    <div class="flavour__type">
+      <p class="flavour__kicker">02 — Kombucha</p>
+      <h2>STRAW<br>BERRY<br><em>mint</em></h2>
+    </div>
+    <div class="flavour__copy">
+      <p class="flavour__tag">So alive</p>
+      <p>Turn up the flavour with Lipton Kombucha Strawberry Mint! Bursting with natural fruit flavour and a hint of minty freshness, it's the ultimate pick-me-up. Let the tingly bubbles and complex flavours transport you to a world of fun and excitement.</p>
+      <ul class="spec">
+        <li><b>250 ml</b><span>also in 4×250 ml</span></li>
+        <li><b>Low</b><span>in sugar</span></li>
+        <li><b>0.12%</b><span>black tea extract</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="flavour" id="f-mango" data-flavour="mango">
+    <div class="flavour__type">
+      <p class="flavour__kicker">03 — Kombucha</p>
+      <h2>MANGO<br>PASSION<br>FRUIT</h2>
+    </div>
+    <div class="flavour__copy">
+      <p class="flavour__tag">So alive</p>
+      <p>Dive into paradise with Lipton Kombucha Mango Passion fruit! Blended with the exotic flavours of mango and passion fruit, it's a tropical escape in every bottle. Let the natural fruit flavour and tingly bubbles make you feel alive!</p>
+      <ul class="spec">
+        <li><b>250 ml</b><span>also in 4×250 ml</span></li>
+        <li><b>Low</b><span>in sugar</span></li>
+        <li><b>Stevia</b><span>steviol glycosides</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="why" id="why">
+    <h2 class="why__head">TEA MADE<br>DIFFERENTLY.</h2>
+    <div class="why__grid">
+      <article>
+        <p class="why__word">Natural</p>
+        <p>With naturally fermented tea. Kombucha is tea that contains live cultures — in here, <i>Bacillus coagulans</i>.</p>
+      </article>
+      <article>
+        <p class="why__word">Fruity</p>
+        <p>As the world's tea expert, Lipton blended kombucha with natural fruit flavours and its famous tea.</p>
+      </article>
+      <article>
+        <p class="why__word">Low</p>
+        <p>In sugar, and lightly sparkling. Tiny bubbles dance on your tongue while the flavour does the rest.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="ingredients" id="ingredients">
+    <h2>WHAT'S IN THE CAN</h2>
+    <p class="ingredients__list">Carbonated Water, Sugar, Kombucha Powder 0.2% (Maltodextrin, Kombucha Fermented Black Tea), Cider Vinegar, Acids (Malic Acid, Citric Acid), Black Tea Extract 0.12%, Natural Flavourings, Sweetener (Steviol Glycosides from Stevia), Antioxidant (Ascorbic Acid), Living Cultures (Bacillus Coagulans).</p>
+    <div class="ingredients__cans">
+      <figure><img src="imagens/can-raspberry.webp" alt="Lipton Kombucha Raspberry, 250 ml can"><figcaption>Raspberry</figcaption></figure>
+      <figure><img src="imagens/can-strawberry.webp" alt="Lipton Kombucha Strawberry Mint, 250 ml can"><figcaption>Strawberry Mint</figcaption></figure>
+      <figure><img src="imagens/can-mango.webp" alt="Lipton Kombucha Mango Passion Fruit, 250 ml can"><figcaption>Mango Passion Fruit</figcaption></figure>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <p class="foot__big">FEEL<br>KOMBUCHA-CHA</p>
+  <p class="foot__small">
+    Student project, built as an exercise. This is not an official Lipton website and it is not connected to Lipton or PepsiCo.
+    Product photography, flavour copy and the ingredients list are taken from liptonicedtea.com (UK). No prices, claims or flavours were invented.
+  </p>
+</footer>
+
+<script type="importmap">
+{ "imports": { "three": "https://cdnjs.cloudflare.com/ajax/libs/three.js/0.169.0/three.module.min.js" } }
+</script>
+<script type="module" src="js/can.js"></script>
+</body>
+</html>
