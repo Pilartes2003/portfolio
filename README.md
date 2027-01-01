@@ -1,4 +1,4 @@
-# Portfólio — Tommy.dev
+# Portfólio — Tommy Web Design
 
 Portfólio pessoal de desenvolvimento web. Site estático em HTML, CSS e JavaScript, com seletor de idioma PT/EN.
 
